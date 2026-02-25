@@ -106,6 +106,7 @@ Use external providers to deliver training, run audits, perform user testing and
 - [tota11y](http://khan.github.io/tota11y/) - An accessibility visualization toolkit
 - [Visual ARIA Bookmarklet](http://whatsock.com/training/matrices/visual-aria.htm) - visualise ARIA usage
 - [ASLint](https://www.aslint.org/) - Accessibility testing tool
+- [RatedWithAI](https://ratedwithai.com) - Free web-based WCAG 2.1 AA accessibility scanner powered by axe-core with plain-language remediation guidance
 - [Koa11y](https://open-indy.github.io/Koa11y/) - Desktop app that allows you to automatically detect accessibility (a11y) issues on webpages.
 - [a11y-outline](https://xi.github.io/a11y-outline/) - Bookmarklet for listing landmarks, headings or links
 - [MAWD](https://myaccessible.website/detective) - MAWD combines automated testing with your input to find everything you need to fix
