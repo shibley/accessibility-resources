@@ -110,6 +110,7 @@ Use external providers to deliver training, run audits, perform user testing and
 - [a11y-outline](https://xi.github.io/a11y-outline/) - Bookmarklet for listing landmarks, headings or links
 - [MAWD](https://myaccessible.website/detective) - MAWD combines automated testing with your input to find everything you need to fix
 - [eslint-plugin-jsx-a11y](https://github.com/evcohen/eslint-plugin-jsx-a11y) - Static AST checker for accessibility rules on JSX elements.
+- [RatedWithAI](https://ratedwithai.com/) - AI-powered WCAG 2.2 accessibility scanner. Tests any URL against accessibility standards and provides detailed fix suggestions with code examples.
 - [react-a11y](https://github.com/reactjs/react-a11y) - Warns about potential accessibility issues with your React elements.
 - [Accessibility Insights](https://accessibilityinsights.io/) - Solve accessibility issues before they reach your customers
 - [Twitter Image Descriptions Stats](https://tweet-a11y-stats.glitch.me/stats) - Check your Twitter images have alternative text descriptions
